@@ -1,5 +1,5 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>Autonomous robotics systems, AI-driven navigation, and Python-based automation projects.<br>👯 I’m looking to collaborate on<br>Robotics & automation, computer vision, AI tools, and open-source projects.<br>🤝 I’m looking for help with<br>Advanced robotics algorithms, autonomy, and system optimization.<br>🌱 I’m currently learning<br>Python, computer vision, autonomous navigation, and robotics software stacks.<br>💬 Ask me about<br>Robotics projects, Python, AI, automation, creative tech, and anime.<br>⚡ Fun fact<br>I build robots, write poetry, and binge anime—sometimes all in one day.
+#  About Me:
+ I’m currently working on<br>Autonomous robotics systems, AI-driven navigation, and Python-based automation projects.<br> I’m looking to collaborate on<br>Robotics & automation, computer vision, AI tools, and open-source projects.<br> I’m looking for help with<br>Advanced robotics algorithms, autonomy, and system optimization.<br> I’m currently learning<br>Python, computer vision, autonomous navigation, and robotics software stacks.<br> Ask me about<br>Robotics projects, Python, AI, automation, creative tech, and anime.<br>⚡ Fun fact<br>I build robots, write poetry, and binge anime—sometimes all in one day.
 
 
 ## 🌐 Socials:
